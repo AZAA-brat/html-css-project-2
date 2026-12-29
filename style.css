@@ -10,4 +10,8 @@ h1 {
     margin: 20px 0;
     border-bottom: 2px solid black;
 }
-
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
